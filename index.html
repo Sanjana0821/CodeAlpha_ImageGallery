@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">My Image Gallery</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button class="btn active" data-filter="all">All</button>
+    <button class="btn" data-filter="nature">Nature</button>
+    <button class="btn" data-filter="city">City</button>
+    <button class="btn" data-filter="people">People</button>
+  </div>
+
+  <!-- Gallery Container -->
+  <div class="gallery">
+    <div class="image" data-category="nature">
+      <img src="https://picsum.photos/id/1018/400/250" alt="Nature 1">
+    </div>
+    <div class="image" data-category="city">
+      <img src="https://picsum.photos/id/1011/400/250" alt="City 1">
+    </div>
+    <div class="image" data-category="people">
+      <img src="https://picsum.photos/id/1005/400/250" alt="People 1">
+    </div>
+    <div class="image" data-category="nature">
+      <img src="https://picsum.photos/id/1025/400/250" alt="Nature 2">
+    </div>
+    <div class="image" data-category="city">
+      <img src="https://picsum.photos/id/1020/400/250" alt="City 2">
+    </div>
+    <div class="image" data-category="people">
+      <img src="https://picsum.photos/id/1003/400/250" alt="People 2">
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-image" src="" alt="">
+    <div class="nav">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
